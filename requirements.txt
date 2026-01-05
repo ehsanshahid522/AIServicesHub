@@ -1,0 +1,10 @@
+flask
+transformers
+torch
+pillow
+numpy
+gtts
+SpeechRecognition
+sentencepiece
+flask-cors
+librosa
